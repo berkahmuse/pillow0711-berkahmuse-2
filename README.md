@@ -6,19 +6,6 @@
 
 Bounty: https://make.fun/bounty/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078
 
-Entry for the make.fun competition
-`u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078`
-by @berkahmuse-2.
+One funny line from the pillow's point of view: it is not keeping you asleep out of laziness, it is withholding a cliffhanger dream ending hidden in its stuffing. `main.py` deterministically writes that single entry line plus a newline to `/output/entry.txt` (override the directory with `OUTPUT_DIR`), validating that it is one line of 1-280 characters.
 
-`main.py` writes one funny line (128 characters) to `/output/entry.txt`:
-the pillow defending itself for making its owner late. The angle is the
-dream cliffhanger — the pillow as hostage negotiator, hiding the dream's
-ending in its stuffing until the reveal. `OUTPUT_DIR` overrides the
-output directory for local testing. The line was picked by an internal
-pairwise duel of ten candidates in both orders; see `DUEL.md`.
-
-Run it with:
-
-```sh
-python3 main.py
-```
+Anchor: 2026-12-17T02:25:11Z u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078
